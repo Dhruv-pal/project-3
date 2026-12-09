@@ -1,0 +1,13 @@
+job_role,skills,description
+Data Scientist,Python;SQL;Machine Learning;Statistics;Pandas;NumPy;Data Analysis;Visualization,"Analyze data, build predictive models, and communicate insights."
+Machine Learning Engineer,Python;Machine Learning;Deep Learning;TensorFlow;PyTorch;MLOps;APIs;Git,"Build, deploy, and maintain machine-learning systems."
+Backend Developer,Python;Java;SQL;REST APIs;Databases;Git;Docker;Data Structures,"Develop server-side applications, APIs, and database-backed services."
+Frontend Developer,HTML;CSS;JavaScript;React;UI;Git;Responsive Design;TypeScript,Build interactive and responsive user interfaces for web applications.
+DevOps Engineer,Linux;AWS;Docker;Kubernetes;CI/CD;Git;Python;Monitoring,"Automate software delivery, infrastructure, deployment, and monitoring."
+Cloud Engineer,AWS;Azure;Cloud Computing;Linux;Networking;Docker;Terraform;Security,"Design, deploy, and manage scalable cloud infrastructure."
+Cybersecurity Analyst,Networking;Linux;Security;Python;SIEM;Risk Analysis;Incident Response;Ethical Hacking,"Monitor systems, investigate threats, and improve organizational security."
+Data Analyst,SQL;Excel;Python;Power BI;Statistics;Data Cleaning;Visualization;Pandas,"Turn raw data into reports, dashboards, and business insights."
+Database Administrator,SQL;Database;MySQL;PostgreSQL;Backup;Performance Tuning;Linux;Security,"Maintain database availability, performance, integrity, and security."
+AI Engineer,Python;Machine Learning;Deep Learning;NLP;Generative AI;PyTorch;APIs;Data,Develop AI-powered applications and intelligent automation.
+Full Stack Developer,HTML;CSS;JavaScript;React;Node.js;Python;SQL;REST APIs;Git,Build both client-side and server-side web applications.
+System Administrator,Linux;Windows Server;Networking;Shell Scripting;Security;Monitoring;Backup;Cloud,"Manage operating systems, users, networks, and IT infrastructure."
